@@ -1,14 +1,14 @@
 Backtest Results Overview
 ------------------------------------------------------------
-Year: 2014 | AvgRet: +5.11% | AvgHold: 13.5d | Trades: 28 | Serial Used: 7 | Total: +65.22% | Cumulative: +65.22%
-Year: 2015 | AvgRet: +0.78% | AvgHold: 23.1d | Trades: 50 | Serial Used: 9 | Total: +23.79% | Cumulative: +104.52%
-Year: 2016 | AvgRet: +3.72% | AvgHold: 16.4d | Trades: 41 | Serial Used: 7 | Total: +32.51% | Cumulative: +171.02%
-Year: 2017 | AvgRet: +3.73% | AvgHold: 24.3d | Trades: 21 | Serial Used: 4 | Total: -8.72% | Cumulative: +147.40%
-Year: 2018 | AvgRet: +0.21% | AvgHold: 18.6d | Trades: 47 | Serial Used: 4 | Total: -14.71% | Cumulative: +111.00%
-Year: 2019 | AvgRet: +5.14% | AvgHold: 18.7d | Trades: 113 | Serial Used: 10 | Total: +42.49% | Cumulative: +200.65%
-Year: 2020 | AvgRet: +3.43% | AvgHold: 17.0d | Trades: 75 | Serial Used: 9 | Total: +8.15% | Cumulative: +225.15%
-Year: 2021 | AvgRet: +4.54% | AvgHold: 18.6d | Trades: 44 | Serial Used: 8 | Total: +48.21% | Cumulative: +381.91%
-Year: 2022 | AvgRet: -0.84% | AvgHold: 25.3d | Trades: 191 | Serial Used: 8 | Total: -15.22% | Cumulative: +308.56%
-Year: 2023 | AvgRet: +5.22% | AvgHold: 18.9d | Trades: 67 | Serial Used: 7 | Total: -8.51% | Cumulative: +273.80%
-Year: 2024 | AvgRet: +4.84% | AvgHold: 19.6d | Trades: 52 | Serial Used: 8 | Total: +65.22% | Cumulative: +517.60%
-Year: 2025 | AvgRet: +2.80% | AvgHold: 22.1d | Trades: 73 | Serial Used: 11 | Total: +79.81% | Cumulative: +1010.50%
+Year: 2014 | AvgRet: +2.19% | AvgHold: 21.3d | Trades: 35 | Serial Used: 8 | Total: +64.92% | Cumulative: +64.92%
+Year: 2015 | AvgRet: +0.70% | AvgHold: 21.8d | Trades: 88 | Serial Used: 9 | Total: +1.72% | Cumulative: +67.75%
+Year: 2016 | AvgRet: +6.54% | AvgHold: 12.2d | Trades: 66 | Serial Used: 12 | Total: +115.43% | Cumulative: +261.39%
+Year: 2017 | AvgRet: +2.53% | AvgHold: 24.3d | Trades: 40 | Serial Used: 9 | Total: +50.86% | Cumulative: +445.18%
+Year: 2018 | AvgRet: +0.95% | AvgHold: 13.9d | Trades: 137 | Serial Used: 9 | Total: +37.50% | Cumulative: +649.62%
+Year: 2019 | AvgRet: +4.75% | AvgHold: 19.3d | Trades: 122 | Serial Used: 9 | Total: +35.98% | Cumulative: +919.35%
+Year: 2020 | AvgRet: +9.28% | AvgHold: 11.1d | Trades: 268 | Serial Used: 12 | Total: +156.62% | Cumulative: +2515.91%
+Year: 2021 | AvgRet: +3.98% | AvgHold: 20.9d | Trades: 50 | Serial Used: 7 | Total: +58.06% | Cumulative: +4034.76%
+Year: 2022 | AvgRet: -2.75% | AvgHold: 25.6d | Trades: 284 | Serial Used: 8 | Total: -29.43% | Cumulative: +2818.05%
+Year: 2023 | AvgRet: +3.79% | AvgHold: 21.0d | Trades: 110 | Serial Used: 9 | Total: +4.68% | Cumulative: +2954.63%
+Year: 2024 | AvgRet: +3.88% | AvgHold: 18.2d | Trades: 102 | Serial Used: 7 | Total: -21.29% | Cumulative: +2304.26%
+Year: 2025 | AvgRet: +2.90% | AvgHold: 18.9d | Trades: 124 | Serial Used: 7 | Total: -14.56% | Cumulative: +1954.25%

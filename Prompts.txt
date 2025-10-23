@@ -1,48 +1,38 @@
-#PROMPT 1
-Create a complete Python script named playGround.py that performs yearly backtesting of all CSV stock files inside a yahooStockData folder.
-The script should:
--Use RSI, 50-day MA, and 100-day MA for signals.
--Include parameters DEEP_DISCOUNT=0.15, MA_LONG=100, MA_SHORT=50, RSI_PERIOD=14, RSI_OVERSOLD=40, RSI_OVERBOUGHT=75, RSI_BULLISH_LEVEL=45, and HOLD_MAX_BARS=50.
--Implement buy logic when RSI shows swing rejection or bullish cross and price is below MA100.
--Sell when close > MA100, RSI > overbought, max bars reached, or year-end.
--Output {year}_perf.csv per year, each containing trade details, and a summary with compounded gain.
--Include select_serial_trades() to remove overlapping trades.
--Include generate_results_overview_from_outputs() to build a summary (results_overview.txt) and chart (performance.png) inside /output.
--Ensure no lookahead bias (use rsi_prev and prev["MA_SHORT"] comparisons).
--Use matplotlib and tqdm for progress display and plotting.
+Create a complete, ready-to-run Python project called “S&P 500 RSI Swing Rejection + Bullish Swing Backtesting Project.”
+This project must fully automate the process of downloading data, running a backtest, and generating yearly and overall performance reports. It should simulate a strategy that buys when RSI recovers from oversold or crosses a bullish threshold, and sells when RSI becomes overbought, price crosses above the long moving average, or a holding time limit is reached.
+Your output must include everything needed to run the project immediately:
 
-#PROMPT 2
-Create a Python script named main.py that imports from playGround.py and controls the backtest.
-It should include:
--clean_old_outputs() to remove old CSVs, plots, and results before each run.
--run_full_backtest() to run years 2014–2025, log results, and call generate_results_overview_from_outputs("output") after finishing.
--Append a final summary showing total compounded growth and total return.
--Include optimize_2024() to test multiple DEEP_DISCOUNT values (0.10–0.30) and find the best-performing one.
--Include RUN_OPTIMIZATION = False toggle at the bottom.
--Print console progress messages like “Starting enhanced S&P500 backtest…” and “Backtest complete.”
+Folder structure:
+Root folder: FullStackProject1
+Files: main.py, playGround.py, download_data.py
+Folders: yahooStockData (for CSV data), plots (for charts), output (for summaries).
 
-#PROMPT 3
-Modify the stock_strategy() in playGround.py so that all buy and sell actions happen on the next day’s open, not at the same day’s close.
--When a buy signal is found, use the next bar’s open price as the entry.
--When a sell signal triggers, sell on the next bar’s open.
--Add safety checks to ensure the next day exists.
--Maintain all logging, plotting, and compounded calculations identical to the current structure.
+Environment setup:
+Instructions for creating and activating a virtual environment.
+Dependencies: pandas, numpy, matplotlib, tqdm, yfinance, openpyxl.
 
-#PROMPT 4
-After running main.py, generate a summary file inside /output that lists each year’s:
--Average return per trade
--Average hold time
--Number of trades
--Total compounded return
-and save a line chart (performance.png) showing cumulative growth (×).
--The file should look like:
-Year: 2025 | AvgRet: +5.42% | AvgHold: 21.0d | Trades: 12 | Total: +65.22%
--Also save this data to output/results_overview.txt.
+Scripts:
+download_data.py: downloads Yahoo Finance daily stock data (2013–2025) for a list of major S&P 500 tickers, saving one CSV per ticker in yahooStockData.
+playGround.py: contains all logic — RSI calculation (Wilder’s method), moving averages, trade entry and exit rules, plotting, yearly CSV creation, and summary generation with text, Excel, and charts.
+main.py: cleans old results, writes the intro, runs backtests for 2014–2025, calculates compounded growth, and calls the final summary builder. Include optional optimization for testing different parameters.
 
-#PROMPT 5
-Generate both main.py and playGround.py from scratch to reproduce this working backtest pipeline.
--Use the same folder structure: yahooStockData/, plots/, and output/.
--Ensure each yearly result (*_perf.csv) is saved, summary files are generated, and progress bars show ticker counts.
--Make sure the final console output includes:
- Saved output/results_overview.txt and performance.png
- Backtest complete. See results.txt and /output for summary.
+Outputs:
+Yearly _perf.csv files
+results.txt summary
+Price/RSI plots per ticker
+Final Excel and performance chart in output.
+Incude these parameters as hard parameters
+DEEP_DISCOUNT = 0.10
+MA_LONG = 100
+MA_SHORT = 40
+RSI_PERIOD = 14
+RSI_OVERSOLD = 40
+RSI_OVERBOUGHT = 70
+RSI_BULLISH_LEVEL = 45
+HOLD_MAX_BARS = 40
+
+Execution:
+Step 1: Run python download_data.py
+Step 2: Run python main.py
+Step 3: View results in results.txt, plots/, and output/.
+Write all code in full with no summaries or skipped sections. When complete, I should be able to copy your response, create the files, and immediately run the backtest successfully.
